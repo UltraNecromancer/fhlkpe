@@ -1,0 +1,7 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# Only the agent code and the licence go into the image.
+*
+!agent/
+!agent/**
+!LICENSE
+agent/__pycache__/
